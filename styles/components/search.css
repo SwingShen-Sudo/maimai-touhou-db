@@ -1,0 +1,138 @@
+#left-panel {
+    position: relative;
+}
+
+/* 搜索框 */
+
+#search-input {
+
+    display: block;
+
+    width: auto;
+
+    margin: 16px;
+
+    padding: 18px 20px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #d8d8d8;
+
+    border-radius: 18px;
+
+    background: white;
+
+    font-size: 18px;
+
+    outline: none;
+
+    transition: 0.2s;
+}
+
+#search-input:focus {
+    border-color: #7c9cff;
+
+    box-shadow:
+        0 0 0 4px rgba(124,156,255,0.15);
+}
+
+/* 下拉框 */
+
+#search-suggestions {
+
+    position: absolute;
+
+    top: 102px;
+
+    left: 16px;
+
+    right: 16px;
+
+    z-index: 1000;
+
+    background: white;
+
+    border-radius: 20px;
+
+    border: 1px solid #ececec;
+
+    box-shadow:
+        0 16px 40px rgba(0,0,0,0.12);
+
+    overflow-y: auto;
+
+    max-height: 420px;
+}
+
+#song-list {
+
+    position: relative;
+
+    z-index: 1;
+}
+
+/* 每一项 */
+
+.search-suggestion-item {
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 16px 18px;
+
+    text-decoration: none;
+
+    transition: 0.15s;
+
+    border-bottom:
+        1px solid #f3f3f3;
+}
+
+.search-suggestion-item:last-child {
+    border-bottom: none;
+}
+
+.search-suggestion-item:hover {
+
+    background:
+        #f6f8ff;
+}
+
+/* 类型标签 */
+
+.suggestion-type {
+
+    flex-shrink: 0;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    padding:
+        6px 10px;
+
+    border-radius: 999px;
+
+    background:
+        #eef2ff;
+
+    color:
+        #5f78ff;
+
+    text-transform: uppercase;
+}
+
+/* 文本 */
+
+.suggestion-label {
+
+    color:
+        #222;
+
+    font-size:
+        16px;
+
+    line-height:
+        1.4;
+}

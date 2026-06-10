@@ -1,0 +1,66 @@
+.tag-group {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin-top: 12px;
+
+    margin-bottom: 20px;
+}
+
+.tag {
+
+    display: inline-block;
+
+    padding: 10px 18px;
+
+    border-radius: 999px;
+
+    font-size: 15px;
+
+    transition: 0.2s;
+}
+
+.tag:hover {
+
+    transform: translateY(-1px);
+}
+
+.character-tag {
+
+    background: #dfe7ff;
+
+    color: #4b63c5;
+}
+
+.work-tag {
+
+    background: #ffe1e1;
+
+    color: #d45b5b;
+}
+
+.original-tag {
+
+    background: #ececec;
+
+    color: #555;
+}
+
+.tag.clickable {
+
+    cursor: pointer;
+}
+
+.clickable {
+
+    cursor: pointer;
+}
+
+.clickable:hover {
+
+    opacity: 0.85;
+}

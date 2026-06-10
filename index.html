@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="zh">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>
+        maimai × 东方Project 数据库
+    </title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- 顶部 -->
+
+    <header>
+
+        <div class="header-left">
+    
+            maimai × 东方Project 数据库
+    
+        </div>
+    
+        <div class="header-right">
+    
+            <div class="header-actions">
+
+                <a
+                    href="#/stats"
+                    class="stats-button"
+                >
+                    数据统计
+                </a>
+            
+            </div>
+    
+        </div>
+    
+    </header>
+
+    <!-- 主体 -->
+
+    <main>
+
+        <!-- 左侧 -->
+
+        <section id="left-panel">
+
+            <input
+                type="text"
+                id="search-input"
+                placeholder="搜索歌曲 / 角色 / 原作 / 原曲..."
+            >
+            
+            <div id="search-suggestions"></div>
+            <div id="song-list"></div>
+
+        </section>
+
+        <!-- 右侧 -->
+
+        <section id="right-panel">
+
+            <!-- 关键就是这个 -->
+
+            <div id="song-detail">
+
+                <h2>
+                    请选择一首曲目
+                </h2>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- JS -->
+
+    <script type="module" src="./js/app/main.js"></script>
+
+</body>
+
+</html>

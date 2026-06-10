@@ -1,0 +1,32 @@
+.info-card {
+
+    background: white;
+
+    border-radius: 24px;
+
+    padding: 32px;
+
+    margin-top: 32px;
+
+    box-shadow: 0 2px 10px rgba(0,0,0,0.04);
+}
+
+.song-header {
+
+    margin-bottom: 28px;
+}
+
+.section-block {
+
+    margin-top: 28px;
+}
+
+.aggregate-section {
+
+    margin-top: 24px;
+}
+
+.aggregate-section:first-child {
+
+    margin-top: 0;
+}

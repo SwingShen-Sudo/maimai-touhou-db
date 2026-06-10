@@ -1,0 +1,46 @@
+body {
+
+    background-color: #f4f5f7;
+
+    color: #222;
+}
+
+main {
+
+    display: flex;
+
+    height: calc(100vh - 72px);
+}
+
+/* 左侧 */
+
+#left-panel {
+
+    width: 360px;
+
+    background-color: white;
+
+    border-right: 1px solid #ddd;
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+/* 右侧 */
+
+#right-panel {
+
+    flex: 1;
+
+    overflow-y: auto;
+
+    padding: 36px;
+}
+
+/* 详情主体 */
+
+#song-detail {
+
+    max-width: 900px;
+}
